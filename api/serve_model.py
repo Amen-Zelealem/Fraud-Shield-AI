@@ -1,4 +1,3 @@
-import utils.session
 from flask import Flask
 import logging
 from routes.predict import predict_bp
